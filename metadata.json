@@ -1,0 +1,6 @@
+{
+  "name": "4D Laser Light Show Studio",
+  "description": "Interactive 4D laser light show and audio visualizer with music reactivity, customizable laser rigs, and 4D geometric projections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
